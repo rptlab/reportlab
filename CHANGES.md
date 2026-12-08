@@ -10,10 +10,10 @@ mentioned. If we missed you, please let us know!
 
 CHANGES 5.1.3    27/11/2026
 ---------------------------
-    * try to prevent complex values in rl_config globals
-    * rl_safe_eval prevent << or >> excessive resource usage maksymilian dot grygiel at isec dot pl
-    * change default encryption strength to 128 maksymilian dot grygiel at isec dot pl
-    * removed fontfinder.py maksymilian dot grygiel at isec dot pl
+    * Try to ensure that values used in `rl_config` globals are restricted to appropriate, primitive types such as numbers, strings, lists and sets.
+    * rl_safe_eval:  prevent excessive resource usage through use of  `<<` or `>>` operators in evaluated functions, which could eat unlimited memory - reported by *maksymilian dot grygiel at isec dot pl*
+    * Change default encryption strength to 128 - reported by *maksymilian dot grygiel at isec dot pl*
+    * Removed `reportlab/lib/fontfinder.py`, an old module our code has not used in years, due to a pickle deserialisation issue reported by *mratmornkhant at gmail dot com* in July, and again by *maksymilian dot grygiel at isec dot pl* in November
 
 CHANGES 5.1.2    25/11/2026
 ---------------------------
